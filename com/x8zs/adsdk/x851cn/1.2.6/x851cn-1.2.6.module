@@ -1,0 +1,208 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.x8zs.adsdk",
+    "module": "x851cn",
+    "version": "1.2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "6.8.3",
+      "buildId": "4vzkizvb4bez7n23oyotmn4xma"
+    }
+  },
+  "variants": [
+    {
+      "name": "x851cnReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "x851cn-1.2.6.aar",
+          "url": "x851cn-1.2.6.aar",
+          "size": 155923,
+          "sha512": "c019ecb121cf371c80e44eb6f93bdcd67a3e7e1bdcf00417196393c7f96871a047a9e9c55ff29c35ec213ef501e3bf80c46a72f74dd751718775df879ab5e6be",
+          "sha256": "aa9eb680930ed6f6b3849d796be8a36f49e25ba8fb4830f3a04e5ef2406a5294",
+          "sha1": "323b75d4331cb0fe47895fb5af673420910b28da",
+          "md5": "75ce8549f9ddf8ad97ec2594b9bd7f3f"
+        }
+      ]
+    },
+    {
+      "name": "x851cnReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.sigmob.sdk",
+          "module": "common",
+          "version": {
+            "requires": "1.8.3"
+          }
+        },
+        {
+          "group": "com.sigmob.sdk",
+          "module": "adsdk",
+          "version": {
+            "requires": "4.23.2"
+          }
+        },
+        {
+          "group": "com.sigmob.sdk",
+          "module": "tobid",
+          "version": {
+            "requires": "4.6.20"
+          }
+        },
+        {
+          "group": "com.sigmob.sdk",
+          "module": "xbid",
+          "version": {
+            "requires": "1.0.0-4.6.20"
+          }
+        },
+        {
+          "group": "com.beizi",
+          "module": "fusion",
+          "version": {
+            "requires": "5.2.1.8"
+          }
+        },
+        {
+          "group": "com.sigmob.sdk",
+          "module": "beizi",
+          "version": {
+            "requires": "5.2.1.8-4.6.20"
+          }
+        },
+        {
+          "group": "com.baidu.mobads",
+          "module": "mobads",
+          "version": {
+            "requires": "9.391"
+          }
+        },
+        {
+          "group": "com.sigmob.sdk",
+          "module": "bd",
+          "version": {
+            "requires": "9.391-4.6.20"
+          }
+        },
+        {
+          "group": "com.qq.e.union.m",
+          "module": "union",
+          "version": {
+            "requires": "4.640.1510"
+          }
+        },
+        {
+          "group": "com.sigmob.sdk",
+          "module": "gdt",
+          "version": {
+            "requires": "4.640.1510-4.6.20"
+          }
+        },
+        {
+          "group": "com.kwad.sdk",
+          "module": "kssdk-ad",
+          "version": {
+            "requires": "4.4.20.1"
+          }
+        },
+        {
+          "group": "com.sigmob.sdk",
+          "module": "ks",
+          "version": {
+            "requires": "4.4.20.1-4.6.20"
+          }
+        },
+        {
+          "group": "doublejump.top",
+          "module": "base",
+          "version": {
+            "requires": "1.1.19"
+          }
+        },
+        {
+          "group": "doublejump.top",
+          "module": "channel",
+          "version": {
+            "requires": "1.2.7"
+          }
+        },
+        {
+          "group": "doublejump.top",
+          "module": "zhike",
+          "version": {
+            "requires": "1.2.7"
+          }
+        },
+        {
+          "group": "doublejump.top",
+          "module": "adsdk",
+          "version": {
+            "requires": "1.2.7"
+          }
+        },
+        {
+          "group": "com.bun.miitmdid",
+          "module": "oaid",
+          "version": {
+            "requires": "1.0.25"
+          }
+        },
+        {
+          "group": "com.blankj",
+          "module": "utilcodex",
+          "version": {
+            "requires": "1.31.1"
+          }
+        },
+        {
+          "group": "me.drakeet.support",
+          "module": "toastcompat",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.4.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.6.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "x851cn-1.2.6.aar",
+          "url": "x851cn-1.2.6.aar",
+          "size": 155923,
+          "sha512": "c019ecb121cf371c80e44eb6f93bdcd67a3e7e1bdcf00417196393c7f96871a047a9e9c55ff29c35ec213ef501e3bf80c46a72f74dd751718775df879ab5e6be",
+          "sha256": "aa9eb680930ed6f6b3849d796be8a36f49e25ba8fb4830f3a04e5ef2406a5294",
+          "sha1": "323b75d4331cb0fe47895fb5af673420910b28da",
+          "md5": "75ce8549f9ddf8ad97ec2594b9bd7f3f"
+        }
+      ]
+    }
+  ]
+}
