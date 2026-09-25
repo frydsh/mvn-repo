@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.x8zs.adsdk",
+    "module": "stub",
+    "version": "1.2.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "6.8.3",
+      "buildId": "xj4adyjmrbghlkoobq3ybeekg4"
+    }
+  },
+  "variants": [
+    {
+      "name": "stubReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "stub-1.2.7.aar",
+          "url": "stub-1.2.7.aar",
+          "size": 81874,
+          "sha512": "c2a92e2dce618ae864e99b74d97e4347515dc586268b99122b0a98dc54f9beb7224dab9ce85869d6786c211c6f48ead273893de1733d3e6d94bbc06e75b0373b",
+          "sha256": "888b6ffc454c3aead70ea201779518aba7afef07847c0c99c76c48c59490e56a",
+          "sha1": "12bd81cd19c7e522d5132ef68a5c55e4bf33bd20",
+          "md5": "d1cd2f05ea08646d83ee94d1cd4ba5f3"
+        }
+      ]
+    },
+    {
+      "name": "stubReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.blankj",
+          "module": "utilcodex",
+          "version": {
+            "requires": "1.31.1"
+          }
+        },
+        {
+          "group": "me.drakeet.support",
+          "module": "toastcompat",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.4.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.6.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "stub-1.2.7.aar",
+          "url": "stub-1.2.7.aar",
+          "size": 81874,
+          "sha512": "c2a92e2dce618ae864e99b74d97e4347515dc586268b99122b0a98dc54f9beb7224dab9ce85869d6786c211c6f48ead273893de1733d3e6d94bbc06e75b0373b",
+          "sha256": "888b6ffc454c3aead70ea201779518aba7afef07847c0c99c76c48c59490e56a",
+          "sha1": "12bd81cd19c7e522d5132ef68a5c55e4bf33bd20",
+          "md5": "d1cd2f05ea08646d83ee94d1cd4ba5f3"
+        }
+      ]
+    }
+  ]
+}
