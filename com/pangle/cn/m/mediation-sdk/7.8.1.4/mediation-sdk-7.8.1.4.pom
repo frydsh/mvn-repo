@@ -3,7 +3,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.pangle.cn.m</groupId>
-  <artifactId>adsdk</artifactId>
-  <version>6.8.4.1</version>
+  <artifactId>mediation-sdk</artifactId>
+  <version>7.8.1.4</version>
   <packaging>aar</packaging>
 </project>
